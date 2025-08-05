@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eBay Listing | Template</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border: 2px solid #e0e0e0;
+            overflow: hidden;
+        }
+        .shop-banner {
+            background-color: #f1f8ff;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid #005ba1;
+        }
+        .shop-banner img {
+            height: 60px;
+            border-radius: 8px;
+        }
+        .shop-banner a {
+            text-decoration: none;
+            color: #005ba1;
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+        .recommendations {
+            padding: 30px 40px;
+        }
+        .recommendations h2 {
+            color: #005ba1;
+            font-size: 1.8rem;
+        }
+        .item-grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .item-grid div {
+            width: 30%;
+            text-align: center;
+        }
+        .item-grid img {
+            max-width: 100%;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+        .header {
+            background: linear-gradient(90deg, #005ba1, #0099cc);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin: 0;
+        }
+        .content {
+            padding: 20px 40px;
+        }
+        .footer {
+            background: linear-gradient(90deg, #005ba1, #0099cc);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            .item-grid div {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="shop-banner">
+            <a href="https://www.ebay.co.uk/str/otoantiques" target="_blank">
+                <img src="https://otoantiques.com/wp-content/uploads/2022/03/Artboard-6.jpg" alt="OTOAntiques Logo">
+                <div>Visit My eBay Shop for More Antiques</div>
+            </a>
+        </div>
+
+        <div class="recommendations">
+            <h2>🛍️ You May Also Like</h2>
+            <div class="item-grid">
+                <div>
+                    <a href="#"><img src="https://via.placeholder.com/200" alt="Item 1"><p>Item 1 Title</p></a>
+                </div>
+                <div>
+                    <a href="#"><img src="https://via.placeholder.com/200" alt="Item 2"><p>Item 2 Title</p></a>
+                </div>
+                <div>
+                    <a href="#"><img src="https://via.placeholder.com/200" alt="Item 3"><p>Item 3 Title</p></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="header">
+            <h1>Large Chinese Porcelain Bowl Famille Rose Qianlong Period</h1>
+        </div>
+
+        <div class="content">
+            <p>This is where your main product description, details, and collector’s notes go.</p>
+        </div>
+
+        <div class="footer">
+            <p>🛒 Thank you for visiting OTOAntiques</p>
+        </div>
+    </div>
+</body>
+</html>
